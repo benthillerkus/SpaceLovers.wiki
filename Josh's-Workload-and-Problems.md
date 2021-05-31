@@ -1,7 +1,7 @@
 # Sound
 
 Für uns war von Anfang an klar, dass ein Spiel ohne Sounds unfertig wirkt.
-Da kam es sehr gelegen, dass es eine gleichnamig Library für Processing existiert.
+Da kam es sehr gelegen, dass eine gleichnamig Library für Processing existiert.
 Um Urheberrechtsproblemen aus dem Weg zu gehen sind alle Sound-Effekte und der Soundtrack von (mir?) Joshua erstellt worden. (mit Ableton Live Lite)
 Die größte Schwierigkeit beim Erstellen der Sounds war (für mich) das Mixing und Mastering, da (ich) er damit noch nicht 
 so viel Erfahrung hat.

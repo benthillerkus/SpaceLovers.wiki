@@ -112,7 +112,7 @@ Dieser Fix ist unter anderem in der `Ship.draw()` in [`Ship.pde`](https://github
 
 ## Sound
 
-Es gibt eine offizielle Library für Audio namens `Processing-Sound`. Leider fängt diese unweigerlich nach einer gewissen Anzahl an abgespielten Geräuschen zu glitchen. Aus irgendwelchen Gründen gibt es auch Probleme mit Bildschirmübertragungen mit der, wenn nur das Processing-Fenster übertragen wird (ganzen Desktop übertrage ist ok). Die Framerate bricht bei uns auf 20fps ein, und nach kurzer Zeit crasht die Anwendung.
+Es gibt eine offizielle Library für Audio namens `Processing-Sound`. Leider fängt diese unweigerlich nach einer gewissen Anzahl an abgespielten Geräuschen zu glitchen. Aus irgendwelchen Gründen gibt es auch Probleme mit Bildschirmübertragungen mit der, wenn nur das Processing-Fenster übertragen wird (ganzen Desktop übertragen ist ok). Die Framerate bricht bei uns auf 20fps ein, und nach kurzer Zeit crasht die Anwendung.
 `Processing-Sound` verlangsamt auch den Start der Anwendung massivst und kommt manchmal mit sehr langen, sehr komischen Fehlermeldungen auf manchen Rechnern bei manchen Starts an.
 
 Nach der Präsentation haben wir die beiden Sounds, die am häufigsten abgespielt werden, auf die `Minim`-Library, die von dem Rythm-Game-Team benutzt wurde (danke Niclas für den Tipp und die Links zur Doku) umgezogen.
